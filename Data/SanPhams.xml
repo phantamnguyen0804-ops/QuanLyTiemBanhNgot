@@ -1,0 +1,264 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<DS>
+	<!-- DANHH SÁCH KHÁCH HÀNG VÀ CÁC DÒNG BÁNH KHÁCH HÀNG ĐÃ MUA -->
+	<KhachHang>
+		<MaKH>KH001</MaKH>
+		<TenKH>Ly Hai Nguyen</TenKH>
+		<SDT>0912345678</SDT>
+		<DanhSachBanhMua>
+			<Banh loai="KEM">
+				<TenBanh>Bánh Kem 28cm</TenBanh>
+				<NgaySX>2025-06-20</NgaySX>
+				<HanSuDung>7</HanSuDung>
+				<GiaBan>200000</GiaBan>
+				<KichThuoc>28</KichThuoc>
+			</Banh>
+			<Banh loai="HANDMADE">
+				<TenBanh>Bánh Handmade 1</TenBanh>
+				<NgaySX>2025-06-01</NgaySX>
+				<HanSuDung>10</HanSuDung>
+				<GiaBan>100000</GiaBan>
+				<DongBanh>Singapore</DongBanh>
+				<SoLuong>4</SoLuong>
+			</Banh>
+			<Banh loai="NGOT">
+				<TenBanh>Bánh Tart</TenBanh>
+				<NgaySX>2025-07-01</NgaySX>
+				<HanSuDung>5</HanSuDung>
+				<GiaBan>150000</GiaBan>
+				<CachBaoQuan>true</CachBaoQuan>
+			</Banh>
+			<Banh loai="NGOT">
+				<TenBanh>Bánh Chocolate</TenBanh>
+				<NgaySX>2025-07-02</NgaySX>
+				<HanSuDung>7</HanSuDung>
+				<GiaBan>140000</GiaBan>
+				<CachBaoQuan>true</CachBaoQuan>
+			</Banh>
+			<Banh loai="KEM">
+				<TenBanh>Bánh Kem Socola</TenBanh>
+				<NgaySX>2025-07-12</NgaySX>
+				<HanSuDung>6</HanSuDung>
+				<GiaBan>220000</GiaBan>
+				<KichThuoc>28</KichThuoc>
+			</Banh>
+			<Banh loai="HANDMADE">
+				<TenBanh>Bánh Handmade 5</TenBanh>
+				<NgaySX>2025-07-18</NgaySX>
+				<HanSuDung>12</HanSuDung>
+				<GiaBan>150000</GiaBan>
+				<DongBanh>Vietnam</DongBanh>
+				<SoLuong>3</SoLuong>
+			</Banh>
+		</DanhSachBanhMua>
+	</KhachHang>
+
+	<KhachHang>
+		<MaKH>KH002</MaKH>
+		<TenKH>Tran Minh Tuan</TenKH>
+		<SDT>0987654321</SDT>
+		<DanhSachBanhMua>
+			<Banh loai="HANDMADE">
+				<TenBanh>Bánh Handmade 2</TenBanh>
+				<NgaySX>2025-07-05</NgaySX>
+				<HanSuDung>15</HanSuDung>
+				<GiaBan>120000</GiaBan>
+				<DongBanh>Malaysia</DongBanh>
+				<SoLuong>6</SoLuong>
+			</Banh>
+			<Banh loai="HANDMADE">
+				<TenBanh>Bánh Handmade 3</TenBanh>
+				<NgaySX>2025-06-25</NgaySX>
+				<HanSuDung>12</HanSuDung>
+				<GiaBan>110000</GiaBan>
+				<DongBanh>Thailand</DongBanh>
+				<SoLuong>8</SoLuong>
+			</Banh>
+			<Banh loai="KEM">
+				<TenBanh>Bánh Kem 20cm</TenBanh>
+				<NgaySX>2025-06-10</NgaySX>
+				<HanSuDung>5</HanSuDung>
+				<GiaBan>180000</GiaBan>
+				<KichThuoc>20</KichThuoc>
+			</Banh>
+			<Banh loai="NGOT">
+				<TenBanh>Bánh Su Kem</TenBanh>
+				<NgaySX>2025-07-15</NgaySX>
+				<HanSuDung>3</HanSuDung>
+				<GiaBan>90000</GiaBan>
+				<CachBaoQuan>true</CachBaoQuan>
+			</Banh>
+			<Banh loai="NGOT">
+				<TenBanh>Bánh Chocolate</TenBanh>
+				<NgaySX>2025-07-02</NgaySX>
+				<HanSuDung>7</HanSuDung>
+				<GiaBan>140000</GiaBan>
+				<CachBaoQuan>true</CachBaoQuan>
+			</Banh>
+			<Banh loai="HANDMADE">
+				<TenBanh>Bánh Handmade 4</TenBanh>
+				<NgaySX>2025-07-10</NgaySX>
+				<HanSuDung>10</HanSuDung>
+				<GiaBan>130000</GiaBan>
+				<DongBanh>Japan</DongBanh>
+				<SoLuong>5</SoLuong>
+			</Banh>
+		</DanhSachBanhMua>
+	</KhachHang>
+
+	<KhachHang>
+		<MaKH>KH003</MaKH>
+		<TenKH>Nguyen Van An</TenKH>
+		<SDT>0911223344</SDT>
+		<DanhSachBanhMua>
+			<Banh loai="HANDMADE">
+				<TenBanh>Bánh Handmade 2</TenBanh>
+				<NgaySX>2025-07-05</NgaySX>
+				<HanSuDung>15</HanSuDung>
+				<GiaBan>120000</GiaBan>
+				<DongBanh>Malaysia</DongBanh>
+				<SoLuong>6</SoLuong>
+			</Banh>
+			<Banh loai="HANDMADE">
+				<TenBanh>Bánh Handmade 5</TenBanh>
+				<NgaySX>2025-07-18</NgaySX>
+				<HanSuDung>12</HanSuDung>
+				<GiaBan>150000</GiaBan>
+				<DongBanh>Vietnam</DongBanh>
+				<SoLuong>3</SoLuong>
+			</Banh>
+		</DanhSachBanhMua>
+	</KhachHang>
+
+	<KhachHang>
+		<MaKH>KH004</MaKH>
+		<TenKH>Pham Thi Lan</TenKH>
+		<SDT>0933445566</SDT>
+		<DanhSachBanhMua>
+			<Banh loai="KEM">
+				<TenBanh>Bánh Kem 20cm</TenBanh>
+				<NgaySX>2025-06-10</NgaySX>
+				<HanSuDung>5</HanSuDung>
+				<GiaBan>180000</GiaBan>
+				<KichThuoc>20</KichThuoc>
+			</Banh>
+			<Banh loai="NGOT">
+				<TenBanh>Bánh Chocolate</TenBanh>
+				<NgaySX>2025-07-02</NgaySX>
+				<HanSuDung>7</HanSuDung>
+				<GiaBan>140000</GiaBan>
+				<CachBaoQuan>true</CachBaoQuan>
+			</Banh>
+			<Banh loai="NGOT">
+				<TenBanh>Bánh Su Kem</TenBanh>
+				<NgaySX>2025-07-15</NgaySX>
+				<HanSuDung>3</HanSuDung>
+				<GiaBan>90000</GiaBan>
+				<CachBaoQuan>true</CachBaoQuan>
+			</Banh>
+		</DanhSachBanhMua>
+	</KhachHang>
+
+	<KhachHang>
+		<MaKH>KH005</MaKH>
+		<TenKH>Le Van Binh</TenKH>
+		<SDT>0922334455</SDT>
+		<DanhSachBanhMua>
+			<Banh loai="HANDMADE">
+				<TenBanh>Bánh Handmade 3</TenBanh>
+				<NgaySX>2025-06-25</NgaySX>
+				<HanSuDung>12</HanSuDung>
+				<GiaBan>110000</GiaBan>
+				<DongBanh>Thailand</DongBanh>
+				<SoLuong>8</SoLuong>
+			</Banh>
+			<Banh loai="HANDMADE">
+				<TenBanh>Bánh Handmade 4</TenBanh>
+				<NgaySX>2025-07-10</NgaySX>
+				<HanSuDung>10</HanSuDung>
+				<GiaBan>130000</GiaBan>
+				<DongBanh>Japan</DongBanh>
+				<SoLuong>5</SoLuong>
+			</Banh>
+		</DanhSachBanhMua>
+	</KhachHang>
+
+	<!--CÁC SẢN PHẨM CÓ SẴN TRONG CỬA HÀNG-->
+	<SanPham>
+		<Banh loai="NGOT">
+			<TenBanh>Bánh Tart</TenBanh>
+			<NgaySX>2025-07-01</NgaySX>
+			<HanSuDung>5</HanSuDung>
+			<GiaBan>150000</GiaBan>
+			<CachBaoQuan>true</CachBaoQuan>
+		</Banh>
+		<Banh loai="HANDMADE">
+			<TenBanh>Bánh Handmade 1</TenBanh>
+			<NgaySX>2025-06-01</NgaySX>
+			<HanSuDung>10</HanSuDung>
+			<GiaBan>100000</GiaBan>
+			<DongBanh>Singapore</DongBanh>
+			<SoLuong>12</SoLuong>
+		</Banh>
+		<Banh loai="KEM">
+			<TenBanh>Bánh Kem 28cm</TenBanh>
+			<NgaySX>2025-06-20</NgaySX>
+			<HanSuDung>7</HanSuDung>
+			<GiaBan>200000</GiaBan>
+			<KichThuoc>28</KichThuoc>
+		</Banh>
+		<Banh loai="KEM">
+			<TenBanh>Bánh Kem 20cm</TenBanh>
+			<NgaySX>2025-06-10</NgaySX>
+			<HanSuDung>5</HanSuDung>
+			<GiaBan>180000</GiaBan>
+			<KichThuoc>20</KichThuoc>
+		</Banh>
+		<Banh loai="NGOT">
+			<TenBanh>Bánh Chocolate</TenBanh>
+			<NgaySX>2025-07-02</NgaySX>
+			<HanSuDung>7</HanSuDung>
+			<GiaBan>140000</GiaBan>
+			<CachBaoQuan>true</CachBaoQuan>
+		</Banh>
+
+
+		<Banh loai="HANDMADE">
+			<TenBanh>Bánh Handmade 4</TenBanh>
+			<NgaySX>2025-07-10</NgaySX>
+			<HanSuDung>10</HanSuDung>
+			<GiaBan>130000</GiaBan>
+			<DongBanh>Japan</DongBanh>
+			<SoLuong>5</SoLuong>
+		</Banh>
+		<Banh loai="KEM">
+			<TenBanh>Bánh Kem Socola</TenBanh>
+			<NgaySX>2025-07-12</NgaySX>
+			<HanSuDung>6</HanSuDung>
+			<GiaBan>220000</GiaBan>
+			<KichThuoc>28</KichThuoc>
+		</Banh>
+		<Banh loai="NGOT">
+			<TenBanh>Bánh Su Kem</TenBanh>
+			<NgaySX>2025-07-15</NgaySX>
+			<HanSuDung>3</HanSuDung>
+			<GiaBan>90000</GiaBan>
+			<CachBaoQuan>true</CachBaoQuan>
+		</Banh>
+		<Banh loai="HANDMADE">
+			<TenBanh>Bánh Handmade 5</TenBanh>
+			<NgaySX>2025-07-18</NgaySX>
+			<HanSuDung>12</HanSuDung>
+			<GiaBan>150000</GiaBan>
+			<DongBanh>Vietnam</DongBanh>
+			<SoLuong>7</SoLuong>
+		</Banh>
+		<Banh loai="KEM">
+			<TenBanh>Bánh Kem Dâu</TenBanh>
+			<NgaySX>2025-07-20</NgaySX>
+			<HanSuDung>5</HanSuDung>
+			<GiaBan>210000</GiaBan>
+			<KichThuoc>32</KichThuoc>
+		</Banh>
+	</SanPham>
+</DS>
